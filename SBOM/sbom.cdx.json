@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/SGMLSpm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "perl-SGMLSpm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-SGMLSpm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.03ii-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3bbbe8ac76974c5ccf1ef4166178be9f1f3d12cd1443d674a9a0b46f27537398"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "820b084c2f72d0a0c40bd359e0d0b2dc0807f32477488158dfe1f292be4f2080"
+        }
+      ],
+      "purl": "pkg:rpm/perl-SGMLSpm@1.03ii-1",
+      "type": "library",
+      "version": "1.03ii-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f06895c0206dada9f9e7f07ecaeb6a3651fd648f4820f49c1f76bfeaec2f2913"
+        }
+      ],
+      "name": "SGMLSpm-1.03ii.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/D/DM/DMEGG/SGMLSpm-1.03ii.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "SGMLSpm-1.03ii.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/SGMLSpm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "perl-SGMLSpm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-SGMLSpm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.03ii-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3bbbe8ac76974c5ccf1ef4166178be9f1f3d12cd1443d674a9a0b46f27537398"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "820b084c2f72d0a0c40bd359e0d0b2dc0807f32477488158dfe1f292be4f2080"
+        }
+      ],
+      "purl": "pkg:rpm/perl-SGMLSpm@1.03ii-1",
+      "type": "library",
+      "version": "1.03ii-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

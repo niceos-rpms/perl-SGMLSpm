@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-sgmlspm:perl-sgmlspm:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl"
+    ],
+    "Requires": [
+      "openjade"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-SGMLSpm@1.03ii-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "820b084c2f72d0a0c40bd359e0d0b2dc0807f32477488158dfe1f292be4f2080",
+  "metadata_format": 2,
+  "package_dir": "perl-SGMLSpm",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-SGMLSpm.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "SGMLSpm-1.03ii.tar.gz",
+        "gost12": "cc8a96002dd2b485a9d5a9f4c3981a341d0da93837adc6573fd1e878a916747c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "SGMLSpm-1.03ii.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DM/DMEGG/SGMLSpm-1.03ii.tar.gz",
+        "sha256": "f06895c0206dada9f9e7f07ecaeb6a3651fd648f4820f49c1f76bfeaec2f2913",
+        "size": 93250,
+        "token": "https://cpan.metacpan.org/authors/id/D/DM/DMEGG/SGMLSpm-1.03ii.tar.gz",
+        "wanted": "SGMLSpm-1.03ii.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.03ii-1",
+    "gost12": "57e19988da6c69d26cd69717646da3d41ad25084f67b036bc525e4c597aff65e",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "perl-SGMLSpm",
+    "preprocessed_sha256": "c9b613bf02b0c9a0f983941ea9d315b5d2257ee3843ecaf430db77c0a6b499a4",
+    "release": "1",
+    "sha256": "3bbbe8ac76974c5ccf1ef4166178be9f1f3d12cd1443d674a9a0b46f27537398",
+    "summary": "Perl library for parsing the output of nsgmls",
+    "url": "https://metacpan.org/release/SGMLSpm",
+    "version": "1.03ii"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

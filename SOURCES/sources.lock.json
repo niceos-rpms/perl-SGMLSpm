@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "SGMLSpm-1.03ii.tar.gz",
+      "gost12": "cc8a96002dd2b485a9d5a9f4c3981a341d0da93837adc6573fd1e878a916747c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "SGMLSpm-1.03ii.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/D/DM/DMEGG/SGMLSpm-1.03ii.tar.gz",
+      "sha256": "f06895c0206dada9f9e7f07ecaeb6a3651fd648f4820f49c1f76bfeaec2f2913",
+      "size": 93250,
+      "token": "https://cpan.metacpan.org/authors/id/D/DM/DMEGG/SGMLSpm-1.03ii.tar.gz",
+      "wanted": "SGMLSpm-1.03ii.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-SGMLSpm",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.03ii-1",
+    "name": "perl-SGMLSpm",
+    "release": "1",
+    "version": "1.03ii"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-SGMLSpm.spec",
+    "gost12": "57e19988da6c69d26cd69717646da3d41ad25084f67b036bc525e4c597aff65e",
+    "preprocessed_sha256": "c9b613bf02b0c9a0f983941ea9d315b5d2257ee3843ecaf430db77c0a6b499a4",
+    "sha256": "3bbbe8ac76974c5ccf1ef4166178be9f1f3d12cd1443d674a9a0b46f27537398"
+  }
+}
